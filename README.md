@@ -69,8 +69,8 @@ Agribot/
 ├── LICENSE                 # MIT License terms
 ├── .gitignore              # Excluded build files and private directories
 ├── firmware/
-│   └── esp32/
-│       └── esp32.ino       # Arduino firmware sketch
+│   └── esp8266/
+│       └── esp8266.ino     # Arduino firmware sketch
 ├── images/                 # Directory for storing project gallery photographs
 └── private_assets/         # (Excluded) Local folder containing documentation and report files
 ```
@@ -89,7 +89,7 @@ Agribot/
 4. Go to **Tools** > **Board** > **Boards Manager**, search for `esp8266`, and click **Install**.
 
 ### 2. Prepare the Code
-1. Open the project firmware at `firmware/esp32/esp32.ino`.
+1. Open the project firmware at `firmware/esp8266/esp8266.ino`.
 2. Locate the following lines and configure your WiFi credentials:
    ```cpp
    String sta_ssid = "YOUR_WIFI_SSID";          // Replace with your WiFi SSID
