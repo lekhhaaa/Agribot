@@ -1,0 +1,16 @@
+# Private assets containing confidential reports/papers
+private_assets/
+
+# Local configuration / OS metadata files
+desktop.ini
+.DS_Store
+Thumbs.db
+
+# Arduino/ESP compilation artifacts & build outputs
+build/
+bin/
+*.hex
+*.elf
+*.bin
+*.o
+*.d
